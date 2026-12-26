@@ -63,31 +63,38 @@ optimal**, and a better arrangement may exist for any of them.
 ## Where each record started
 
 The certificate does not depend on this section. It is here so that credit is accurate. It comes from
-our run log, `runs.tsv` (all 353 runs), and cannot be checked from the point sets. In that log the
+our run log, `runs.tsv` (985 runs over N = 51 to 130 except 54), and cannot be checked from the point
+sets. In that log the
 mode says where a run started: `hop` = random points; `sym` = random points with a symmetry; `hopT` =
 the published set for the same N; `hopN` = a published neighbour, seed 22 = the N-1 set plus one
-point, seed 23 = the N+1 set minus one point. `flag` is NEW for a run that beat the table and `eq` for
-one that matched it. `difference` is the polished radius minus the table's. `hits` counts how often a
+point, seed 23 = the N+1 set minus one point. Seeds 801 to 808 are eight passes of 240 s runs from
+random points, made on 26 December 2026. `flag` is NEW for a run that beat the table and `eq` for
+one that matched it. `difference` is the polished radius minus the table's;
+for seeds 801 to 808 the table already included our ten sets of 25 December. `hits` counts how often a
 run came within 0.01% of the table's value of 1 - cos(radius), or better; it does not count how often
 it reached our set. Runs more than 0.03 deg above the table were not polished, so their two radii are
 equal. Six `sym` runs (N = 85, 89, 118, 121, 123, 130) found no usable candidate and show `nan`.
 
 "Runs" counts how many of our separate runs for that N ended at exactly this arrangement's radius (to
-0.0000001 deg). No record was reached by more than three runs, so **every one of them may be
-improvable**. We call it **likely** when only one or two runs reached it.
+0.0000001 deg). **Every one of these sets may be improvable.** We call it **likely** when only one or
+two runs reached it.
 
 | N | Runs that reached it started from | Runs that reached it | Likely improvable | Compared with the published set for the same N |
 |---|---|---|---|---|
-| 66 | random points | 1 of 2 | yes | different arrangement (published: Hardin, Sloane and Smith, 1994) |
-| 67 | random points | 1 of 2 | yes | different arrangement (published: Bouchebaba, 2026) |
-| 83 | first the published N = 83 set (Cohn, 2026); then also the published N = 84 set (Hardin, Sloane and Smith, 1994) minus one point, and random points | 3 of 6 | possible | different arrangement (published: Cohn, 2026) |
-| 86 | random points | 1 of 6 | yes | different arrangement (published: Hardin, Sloane and Smith, 1994) |
-| 93 | random points | 1 of 6 | yes | different arrangement (published: Altes and Altes, 2026) |
-| 95 | first the published N = 94 set (Hardin, Sloane and Smith, 1994) plus one point; then also random points | 2 of 6 | yes | different arrangement (published: Altes and Altes, 2026) |
-| 101 | first the published N = 100 set (Altes and Altes, 2026) plus one point; then also random points | 2 of 6 | yes | different arrangement (published: Hardin, Sloane and Smith, 1994) |
-| 104 | published N = 104 set (VerifyHash, 2026); the other five runs, from other starts, all ended above the table value | 1 of 6 | yes | **same arrangement**, only polished further; after the best rotation, no point moves more than 0.008 deg |
-| 105 | random points | 1 of 6 | yes | different arrangement (published: Hardin, Sloane and Smith, 1994) |
-| 127 | random points | 1 of 6 | yes | different arrangement (published: Altes and Altes, 2026) |
+| 65 | random points | 6 of 10 | possible | different arrangement (published: Bouchebaba, 2026) |
+| 66 | random points | 9 of 10 | possible | different arrangement (published: Hardin, Sloane and Smith, 1994) |
+| 67 | random points | 9 of 10 | possible | different arrangement (published: Bouchebaba, 2026) |
+| 83 | first the published N = 83 set (Cohn, 2026); then also the published N = 84 set (Hardin, Sloane and Smith, 1994) minus one point, and random points | 11 of 14 | possible | different arrangement (published: Cohn, 2026) |
+| 86 | random points | 3 of 14 | possible | different arrangement (published: Hardin, Sloane and Smith, 1994) |
+| 93 | random points | 6 of 14 | possible | different arrangement (published: Altes and Altes, 2026) |
+| 94 | random points | 5 of 14 | possible | different arrangement (published: Hardin, Sloane and Smith, 1994) |
+| 95 | first the published N = 94 set (Hardin, Sloane and Smith, 1994) plus one point; then also random points | 5 of 14 | possible | different arrangement (published: Altes and Altes, 2026) |
+| 100 | random points | 4 of 14 | possible | different arrangement (published: Altes and Altes, 2026) |
+| 101 | first the published N = 100 set (Altes and Altes, 2026) plus one point; then also random points | 3 of 14 | possible | different arrangement (published: Hardin, Sloane and Smith, 1994) |
+| 104 | published N = 104 set (VerifyHash, 2026); the other 13 runs, from other starts, all ended above the table value | 1 of 14 | yes | **same arrangement**, only polished further; after the best rotation, no point moves more than 0.008 deg |
+| 105 | random points | 3 of 14 | possible | different arrangement (published: Hardin, Sloane and Smith, 1994) |
+| 115 | random points | 1 of 14 | yes | different arrangement (published: Altes and Altes, 2026) |
+| 127 | random points | 6 of 14 | possible | different arrangement (published: Altes and Altes, 2026) |
 
 "Different arrangement" means that the neighbour graphs (Delaunay triangulations) are not the same
 under any relabelling, rotation or mirror image. `compare.py` tests this exactly, without any
