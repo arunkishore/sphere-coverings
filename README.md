@@ -51,11 +51,11 @@ For every row this does three things:
 
 ## How they were found
 
-`code/covsearch.cpp` runs basin hopping on the largest circumradius of the Delaunay triangles. `code/polish.py` then finishes the best candidates with a sequence of linear programs. [`runs.tsv`](runs.tsv) logs 985 runs over N = 51 to 130 except 54, including the ones that found nothing. A longer search is still running, so more sets may follow.
+`code/covsearch.cpp` runs basin hopping on the largest circumradius of the Delaunay triangles. `code/polish.py` then finishes the best candidates with a sequence of linear programs. [`runs.tsv`](runs.tsv) logs 1,669 runs over N = 51 to 130 except 54, including the ones that found nothing.
 
 ## What is not claimed
 
-These are upper bounds. None of the sets is proven to be the best possible, and a set that few of our runs reached can probably be improved. The clearest case is N = 115, which only 1 of 14 runs reached. [METHOD.md](METHOD.md) has the count for every set.
+These are upper bounds. None of the sets is proven to be the best possible, and a set that few of our runs reached can probably be improved. The clearest case is N = 115, which only 2 of 26 runs reached. [METHOD.md](METHOD.md) has the count for every set.
 
 ## Credit
 
