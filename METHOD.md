@@ -70,7 +70,8 @@ the published set for the same N; `hopN` = a published neighbour, seed 22 = the 
 point, seed 23 = the N+1 set minus one point. Seeds 801 to 820 are 240 s runs from
 random points, made on 26 December 2026: 801 to 810 cover every N in that range, 811 all but N = 78 to 80,
 and 812 to 820 only N = 81 to 130. `flag` is NEW for a run that beat the table and `eq` for
-one that matched it. `difference` is the polished radius minus the table's;
+one that matched it. For some N an `eq` run ends about 0.0000001 deg below the table's value; we put that down
+to rounding and do not count it as a new set. `difference` is the polished radius minus the table's;
 for seeds 801 to 820 the table already included our ten sets of 25 December. `hits` counts how often a
 run came within 0.01% of the table's value of 1 - cos(radius), or better; it does not count how often
 it reached our set. Runs more than 0.03 deg above the table were not polished, so their two radii are

@@ -51,7 +51,7 @@ For every row this does three things:
 
 ## How they were found
 
-`code/covsearch.cpp` runs basin hopping on the largest circumradius of the Delaunay triangles. `code/polish.py` then finishes the best candidates with a sequence of linear programs. [`runs.tsv`](runs.tsv) logs 1,669 runs over N = 51 to 130 except 54, including the ones that found nothing.
+`code/covsearch.cpp` runs basin hopping on the largest circumradius of the Delaunay triangles. `code/polish.py` then finishes the best candidates with a sequence of linear programs. [`runs.tsv`](runs.tsv) logs 1,669 runs over N = 51 to 130 except 54, including the ones that found nothing. Another 152 short runs (15 to 40 seconds) over N = 4 to 50 and N = 54 only matched the table or ended above it, and are not in the log.
 
 ## What is not claimed
 
